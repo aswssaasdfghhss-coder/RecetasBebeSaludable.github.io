@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa de Alimentación para tu Bebé - Nutrición Segura y Deliciosa</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #FDFCFB; /* Color de fondo base suave */
+        }
+        
+        h1, h2, h3, .font-display {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Animación de entrada sutil */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        
+        .fade-in-up.animated {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Efecto de hover para tarjetas */
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+        }
+
+        /* Botón de Acción Principal (CTA) */
+        .btn-primary {
+            background-color: #F472B6; /* Rosa vibrante */
+            box-shadow: 0 8px 20px rgba(244, 114, 182, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            background-color: #EC4899;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(236, 72, 153, 0.4);
+        }
+
+        /* Animación de pulso para elementos importantes */
+        .pulse-gentle {
+            animation: pulseGentle 2.5s infinite;
+        }
+
+        @keyframes pulseGentle {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+        }
+        
+        /* Estilo para el marcador del acordeón */
+        details > summary {
+            list-style: none;
+        }
+        details > summary::-webkit-details-marker {
+            display: none;
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Barra de oferta superior -->
+    <div class="bg-pink-500 text-white text-center py-2.5 font-semibold text-sm">
+        <div class="flex items-center justify-center gap-2">
+            <span>🔥 ¡OFERTA LIMITADA! 60% de descuento solo por hoy 🔥</span>
+        </div>
+    </div>
+
+    <!-- Contenedor Principal -->
+    <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- 1. Hero Section -->
+        <header class="py-16 md:py-24 text-center">
+            <div class="max-w-4xl mx-auto fade-in-up">
+                <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 leading-tight mb-5 font-display">
+                    La Guía <span class="text-pink-500">Definitiva</span><br> para Alimentar a tu Bebé
+                </h1>
+                
+                <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
+                    <strong>+150 recetas peruanas</strong>, menús semanales y el método paso a paso para una alimentación segura y nutritiva desde los primeros bocados.
+                </p>
+
+                <div class="space-y-3 mb-12">
+                    <a href="#precio" class="btn-primary inline-block text-white font-bold text-lg px-10 py-4 rounded-full pulse-gentle">
+                        ¡Quiero la Guía AHORA!
+                    </a>
+                    <p class="text-xs text-slate-500">
+                        <s class="text-red-500">Precio regular: S/ 15.00</s> • <span class="font-bold">Oferta: S/ 6.00</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="flex justify-center mt-12 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="relative w-full max-w-3xl">
+                    <div class="absolute -inset-3 bg-pink-100 rounded-3xl blur-md opacity-50"></div>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx96EWz7zfldr7DWI9InoCelqYqrVKsB0dRLXAwKBOL-svLW1aiglW_JoI&s=10" alt="Mockup del ebook" class="relative rounded-2xl shadow-xl w-full">
+                </div>
+            </div>
+        </header>
+
+        <!-- 2. Sección de Problema/Solución -->
+        <section class="py-16 md:py-24 fade-in-up">
+            <div class="bg-white rounded-3xl p-8 md:p-12 shadow-lg">
+                <div class="max-w-4xl mx-auto text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-8 font-display">
+                        ¿Te sientes <span class="text-pink-500">perdida y ansiosa</span> con la alimentación de tu bebé?
+                    </h2>
+                    
+                    <div class="grid md:grid-cols-2 gap-8 mt-12 text-left">
+                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                            <h3 class="text-xl font-bold text-red-600 mb-4 font-display">😰 Sin esta guía...</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3"><span class="text-red-500 mt-1">❌</span><span>Vives con el miedo constante a los atragantamientos.</span></li>
+                                <li class="flex items-start gap-3"><span class="text-red-500 mt-1">❌</span><span>Pierdes horas preparando comidas que tu bebé no querrá.</span></li>
+                                <li class="flex items-start gap-3"><span class="text-red-500 mt-1">❌</span><span>Corres el riesgo de introducir alimentos de forma incorrecta.</span></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="bg-green-50 p-6 rounded-2xl border border-green-200">
+                            <h3 class="text-xl font-bold text-green-700 mb-4 font-display">✨ Con nuestra guía...</h3>
+                            <ul class="space-y-3">
+                                <li class="flex items-start gap-3"><span class="text-green-600 mt-1">✅</span><span>Introduces alimentos de forma <strong>segura y progresiva</strong>.</span></li>
+                                <li class="flex items-start gap-3"><span class="text-green-600 mt-1">✅</span><span>Tienes <strong>+150 recetas deliciosas</strong> que tu bebé amará.</span></li>
+                                <li class="flex items-start gap-3"><span class="text-green-600 mt-1">✅</span><span>Ganas <strong>confianza y tranquilidad</strong> en cada comida.</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Sección de Beneficios -->
+        <section id="beneficios" class="py-16 md:py-24 fade-in-up">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4 font-display">
+                    Todo para que tu bebé crezca <span class="text-green-600">fuerte y feliz</span>
+                </h2>
+                <div class="w-20 h-1 bg-pink-500 mx-auto"></div>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <div class="card-hover bg-white p-8 rounded-2xl shadow-md text-center border border-slate-100">
+                    <div class="text-5xl mb-4">🛡️</div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 font-display">Alimentación 100% Segura</h3>
+                    <p class="text-slate-600">Aprende a introducir alimentos sin riesgos, con guías de alérgenos y protocolo anti-atragantamiento.</p>
+                </div>
+
+                <div class="card-hover bg-white p-8 rounded-2xl shadow-md text-center border border-slate-100">
+                    <div class="text-5xl mb-4">👨‍🍳</div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 font-display">+150 Recetas Deliciosas</h3>
+                    <p class="text-slate-600">Recetas peruanas adaptadas para bebés, organizadas por edad, fáciles y rápidas de preparar.</p>
+                </div>
+
+                <div class="card-hover bg-white p-8 rounded-2xl shadow-md text-center border border-slate-100">
+                    <div class="text-5xl mb-4">📋</div>
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 font-display">Planificación Semanal</h3>
+                    <p class="text-slate-600">Menús completos y listas de compras que te ahorrarán tiempo y eliminarán el estrés diario.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Sección de Contenido Detallado -->
+        <section class="py-16 md:py-24 fade-in-up">
+            <div class="bg-sky-50 rounded-3xl p-8 md:p-12">
+                <div class="max-w-4xl mx-auto">
+                    <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-900 mb-10 font-display">
+                        Un vistazo al interior de la guía más completa
+                    </h2>
+                    <div class="space-y-3">
+                        <!-- Capítulo 1 -->
+                        <details class="bg-white p-5 rounded-lg shadow-sm group">
+                            <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                                Capítulo 1: ¡Bienvenidos a la Aventura!
+                                <span class="text-sky-500 text-2xl transition-transform transform group-open:rotate-45">+</span>
+                            </summary>
+                            <ul class="mt-4 pt-4 border-t border-slate-200 list-disc list-inside text-slate-600 space-y-2">
+                                <li>Introducción: La importancia de los primeros 1000 días</li>
+                                <li>Nuestra Filosofía: Disfrutar el Viaje</li>
+                                <li>Cómo Usar Esta Guía</li>
+                                <li>Mitos y realidades de la alimentación complementaria</li>
+                            </ul>
+                        </details>
+                        <!-- Capítulo 2 -->
+                        <details class="bg-white p-5 rounded-lg shadow-sm group">
+                            <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                                Capítulo 2: El Gran Comienzo: ¿Cuándo y Cómo Empezar?
+                                <span class="text-sky-500 text-2xl transition-transform transform group-open:rotate-45">+</span>
+                            </summary>
+                            <ul class="mt-4 pt-4 border-t border-slate-200 list-disc list-inside text-slate-600 space-y-2">
+                                <li>Desarrollo neurológico y madurez digestiva</li>
+                                <li>Las 3 Señales CLAVE de que tu Bebé está Listo</li>
+                                <li>Métodos de alimentación complementaria</li>
+                                <li>Preparación del entorno y utensilios</li>
+                            </ul>
+                        </details>
+                        <!-- Capítulo 3 -->
+                        <details class="bg-white p-5 rounded-lg shadow-sm group">
+                            <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                                Capítulo 3: Los Primeros Sabores: Guía de Alimentos y Alérgenos
+                                <span class="text-sky-500 text-2xl transition-transform transform group-open:rotate-45">+</span>
+                            </summary>
+                            <ul class="mt-4 pt-4 border-t border-slate-200 list-disc list-inside text-slate-600 space-y-2">
+                                <li>La importancia crucial del hierro</li>
+                                <li>Micronutrientes esenciales en el primer año</li>
+                                <li>Introducción segura de alérgenos</li>
+                                <li>Alimentos funcionales y superalimentos peruanos</li>
+                            </ul>
+                        </details>
+                        <!-- Capítulo 4 -->
+                        <details class="bg-white p-5 rounded-lg shadow-sm group">
+                            <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">
+                                Capítulo 4: El Recetario Peruano para Bebés
+                                <span class="text-sky-500 text-2xl transition-transform transform group-open:rotate-45">+</span>
+                            </summary>
+                            <ul class="mt-4 pt-4 border-t border-slate-200 list-disc list-inside text-slate-600 space-y-2">
+                                <li>150+ recetas organizadas por etapas</li>
+                                <li>Técnicas de preparación y conservación</li>
+                                <li>Valores nutricionales detallados</li>
+                            </ul>
+                        </details>
+                        <!-- Y así sucesivamente... -->
+                        <details class="bg-white p-5 rounded-lg shadow-sm group">
+                             <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">Capítulo 5: Planificación de Menús y Porciones<span class="text-sky-500 text-2xl transition-transform transform group-open:rotate-45">+</span></summary>
+                             <ul class="mt-4 pt-4 border-t border-slate-200 list-disc list-inside text-slate-600 space-y-2"><li>Menús estacionales</li><li>Guía visual de porciones</li><li>Planificación semanal y mensual</li></ul>
+                        </details>
+                        <details class="bg-white p-5 rounded-lg shadow-sm group">
+                             <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">Capítulo 6: Seguridad en la Mesa<span class="text-sky-500 text-2xl transition-transform transform group-open:rotate-45">+</span></summary>
+                             <ul class="mt-4 pt-4 border-t border-slate-200 list-disc list-inside text-slate-600 space-y-2"><li>Prevención de atragantamiento</li><li>Alimentos prohibidos y de riesgo</li><li>Primeros auxilios pediátricos</li></ul>
+                        </details>
+                        <details class="bg-white p-5 rounded-lg shadow-sm group">
+                             <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">Capítulo 7: Preguntas Frecuentes y Solución de Problemas<span class="text-sky-500 text-2xl transition-transform transform group-open:rotate-45">+</span></summary>
+                             <ul class="mt-4 pt-4 border-t border-slate-200 list-disc list-inside text-slate-600 space-y-2"><li>Problemas digestivos comunes</li><li>Selectividad alimentaria</li><li>Señales de alerta</li></ul>
+                        </details>
+                        <details class="bg-white p-5 rounded-lg shadow-sm group">
+                             <summary class="font-semibold text-lg cursor-pointer flex justify-between items-center">Capítulo 8: Más Allá del Primer Año<span class="text-sky-500 text-2xl transition-transform transform group-open:rotate-45">+</span></summary>
+                             <ul class="mt-4 pt-4 border-t border-slate-200 list-disc list-inside text-slate-600 space-y-2"><li>Transición a la alimentación familiar</li><li>Desarrollo de hábitos saludables</li><li>Alimentación en diferentes contextos</li></ul>
+                        </details>
+                        <div class="bg-yellow-100 border-l-4 border-yellow-400 p-5 rounded-r-lg">
+                            <p class="font-bold text-yellow-800">Y además, los Anexos incluyen:</p>
+                            <ul class="mt-2 list-disc list-inside text-yellow-700">
+                                <li>Tablas nutricionales completas</li>
+                                <li>Lista de compras mensual para imprimir</li>
+                                <li>Recursos adicionales y enlaces de interés</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Sección de Oferta -->
+        <section id="precio" class="py-16 md:py-24 text-center fade-in-up">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 font-display">
+                    Obtén Acceso Inmediato a la Guía Completa
+                </h2>
+                <p class="text-slate-600 mb-8">Únete a miles de mamás que ya están disfrutando de una alimentación sin estrés para sus bebés.</p>
+                
+                <div class="bg-white rounded-3xl p-8 shadow-2xl border-2 border-pink-500">
+                    <p class="text-slate-600 text-lg">Precio de Oferta Especial</p>
+                    <p class="text-6xl font-extrabold text-pink-500 my-2">S/ 6.00</p>
+                    <p class="text-slate-500 mb-6"><s class="text-red-500">Precio Normal: S/ 15.00</s> (Ahorras 60%)</p>
+                    
+                    <ul class="text-left space-y-2 mb-8 text-slate-700">
+                        <li class="flex items-center gap-3"><span class="text-green-500">✅</span><span>Acceso de por vida a la guía</span></li>
+                        <li class="flex items-center gap-3"><span class="text-green-500">✅</span><span>+150 Recetas peruanas fáciles</span></li>
+                        <li class="flex items-center gap-3"><span class="text-green-500">✅</span><span>Menús semanales listos para usar</span></li>
+                        <li class="flex items-center gap-3"><span class="text-green-500">✅</span><span>Descarga inmediata en cualquier dispositivo</span></li>
+                        <li class="flex items-center gap-3"><span class="text-green-500">✅</span><span>Garantía de satisfacción de 30 días</span></li>
+                    </ul>
+
+                    <a href="#" class="btn-primary block w-full text-white font-bold text-xl py-4 rounded-xl pulse-gentle">
+                        🛒 ¡Comprar Ahora por S/ 6.00!
+                    </a>
+                    <p class="text-xs text-slate-500 mt-3">🔒 Pago 100% seguro y protegido</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Sección de Preguntas Frecuentes (FAQ) -->
+        <section class="py-16 md:py-24 fade-in-up">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-slate-900 mb-10 font-display">
+                    Preguntas Frecuentes
+                </h2>
+                <div class="space-y-4">
+                    <details class="bg-white p-6 rounded-xl shadow-sm cursor-pointer card-hover group border border-slate-200">
+                        <summary class="font-semibold text-lg flex justify-between items-center">
+                            ¿En qué dispositivos puedo leer la guía?
+                            <span class="text-slate-500 text-2xl transition-transform transform group-open:rotate-45">+</span>
+                        </summary>
+                        <p class="mt-4 pt-4 border-t text-slate-600">La guía está en formato PDF, por lo que puedes leerla en cualquier smartphone, tablet o computadora. ¡También puedes imprimirla si lo prefieres!</p>
+                    </details>
+                    <details class="bg-white p-6 rounded-xl shadow-sm cursor-pointer card-hover group border border-slate-200">
+                        <summary class="font-semibold text-lg flex justify-between items-center">
+                            ¿El acceso es inmediato después del pago?
+                            <span class="text-slate-500 text-2xl transition-transform transform group-open:rotate-45">+</span>
+                        </summary>
+                        <p class="mt-4 pt-4 border-t text-slate-600">¡Sí! En menos de 2 minutos después de tu compra, recibirás un correo electrónico con el enlace para descargar tu guía y empezar a usarla al instante.</p>
+                    </details>
+                    <details class="bg-white p-6 rounded-xl shadow-sm cursor-pointer card-hover group border border-slate-200">
+                        <summary class="font-semibold text-lg flex justify-between items-center">
+                            ¿Las recetas usan ingredientes fáciles de encontrar en Perú?
+                            <span class="text-slate-500 text-2xl transition-transform transform group-open:rotate-45">+</span>
+                        </summary>
+                        <p class="mt-4 pt-4 border-t text-slate-600">Totalmente. Todas las recetas están pensadas con ingredientes locales que encuentras en cualquier mercado o supermercado peruano, como quinua, camote, zapallo, etc.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Sección de Garantía -->
+        <section class="py-16 md:py-24 fade-in-up">
+            <div class="bg-slate-100 rounded-3xl p-8 md:p-12 max-w-4xl mx-auto text-center">
+                <div class="w-24 h-24 bg-green-200 rounded-full flex items-center justify-center mx-auto mb-5">
+                    <span class="text-4xl text-green-700">🛡️</span>
+                </div>
+                <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-3 font-display">
+                    Garantía Total de 30 Días
+                </h2>
+                <p class="text-slate-600 leading-relaxed max-w-2xl mx-auto">
+                    Tu tranquilidad es nuestra prioridad. Si por cualquier motivo no estás 100% satisfecha con la guía, te devolvemos todo tu dinero. Tu inversión está completamente libre de riesgos.
+                </p>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-white py-10 mt-16">
+        <div class="container mx-auto px-4 text-center text-slate-400 text-sm">
+            <p>© 2024 Guía de Alimentación para Bebés. Todos los derechos reservados.</p>
+            <div class="flex justify-center space-x-4 mt-4">
+                <a href="#" class="hover:text-white">Contacto</a>
+                <a href="#" class="hover:text-white">Política de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <a href="https://wa.me/51928842646?text=Hola!%20Quiero%20adquirir%20la%20guia%20📚" target="_blank" class="fixed bottom-5 right-5 z-50 bg-green-500 text-white p-3.5 rounded-full shadow-lg hover:bg-green-600 transition-transform transform hover:scale-110">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-7 h-7"><path d="M16.6 14.2c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.7-.8.9-.1.1-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.4-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.2.4-.4.1-.1.2-.2.2-.4.1-.1 0-.3-.1-.4-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2 1 2.4c.1.1 1.5 2.3 3.7 3.2.5.2.9.4 1.2.5.5.2 1 .1 1.3-.1.4-.2.6-.9.8-1.1.2-.2.2-.4.1-.5l-.3-.1zM12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-4.4 0-8-3.6-8-8s3.6-8 8-8 8 3.6 8 8-3.6 8-8 8z"/></svg>
+    </a>
+
+    <!-- Script para animaciones -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animated');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+            document.querySelectorAll('.fade-in-up').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
+
